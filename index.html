@@ -1,0 +1,976 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <div class="bg-[#323553] w-full">
+        <div class="max-w-7xl mx-auto">
+            <nav class="sticky top-0 z-50 bg-[#333553] px-3 md:px-6 py-5">
+                <div class="max-w-7xl mx-auto flex items-center justify-between relative">
+
+                    <div class="flex">
+                        <p class="text-3xl font-bold text-[#FFFFFF]">Crypto</p>
+                        <p class="text-3xl font-bold text-[#9B87F5]">Flow</p>
+                    </div>
+
+                    <input type="checkbox" id="menu-toggle" class="hidden peer">
+
+                    <label for="menu-toggle" class="md:hidden text-white text-5xl cursor-pointer select-none">
+                        &#8801;
+                    </label>
+
+                    <div class="hidden absolute top-full left-0 w-full bg-[#333553] flex-col gap-4 p-5 
+                    peer-checked:flex md:relative md:top-0 md:flex md:flex-row md:w-auto md:p-0 md:bg-transparent">
+
+                        <ul class="flex flex-col md:flex-row gap-6 md:gap-8 text-lg text-gray-200">
+                            <li class="cursor-pointer hover:text-white">Features</li>
+                            <li class="cursor-pointer hover:text-white">How it works</li>
+                            <li class="cursor-pointer hover:text-white">Pricing</li>
+                            <li class="cursor-pointer hover:text-white">FAQ</li>
+                        </ul>
+
+                        <div class="flex flex-col md:flex-row gap-4 mt-4 md:mt-0">
+                            <button
+                                class="py-2 px-5 rounded-xl text-gray-200 border border-transparent hover:border-white">Login</button>
+                            <button class="py-2 px-3 rounded-xl bg-[#9B87F5] text-white hover:bg-[#6E59A5]">Buy
+                                now</button>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+
+            <section
+                class="max-w-7xl px-5 py-10 md:py-20 mx-auto flex flex-col md:flex-row justify-between items-center gap-10">
+                <div class="w-full md:w-1/2 flex flex-col gap-8">
+                    <div>
+                        <h3 class="leading-tight">
+                            <span class="text-5xl text-[#AE98F7] font-bold mr-2">Trade</span>
+                            <span class="text-5xl text-[#C6ADF9] font-bold mr-2">Crypto</span>
+                            <span class="text-5xl text-white font-bold">with <br> Confidence & Clarity</span>
+                        </h3>
+
+                        <p class="mt-5 text-gray-200 text-semibold text-2xl">
+                            Experience seamless cryptocurrency trading with real-time <br> analytics, AI-powered
+                            insights,
+                            and
+                            zero commission fees.
+                        </p>
+
+                        <div class="space-x-3">
+                            <button class="px-6 py-3 text-white bg-[#C6ADF9] hover:bg-[#AE98F7] rounded-xl">Start
+                                Trading<i class="fa-solid fa-arrow-right ml-3"></i></button>
+                            <button class="px-6 py-3 my-10 text-white bg-black hover:bg-gray-700 rounded-xl"> View Demo
+                                <i class="fa-solid fa-square-arrow-up-right ml-3"></i> </button>
+                        </div>
+
+                        <div class="flex items-center">
+                            <div class="pr-4">
+                                <h3 class="text-white font-bold text-2xl">$2.5B+</h3>
+                                <p class="text-gray-400">Trading Volume</p>
+                            </div>
+                            <div class="px-4 border-l border-gray-700">
+                                <h3 class="text-white font-bold text-2xl">120k+</h3>
+                                <p class="text-gray-400">Active Traders</p>
+                            </div>
+                            <div class="px-4 border-l border-gray-700">
+                                <h3 class="text-white font-bold text-2xl">50+</h3>
+                                <p class="text-gray-400">Global Markets</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="max-w-xl">
+                    <img class="w-[100%] rounded-2xl"
+                        src="https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?auto=format&fit=crop&h=800"
+                        alt="">
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <div class="bg-[#191D2A] w-full">
+        <div class="mx-auto">
+            <h3 class="text-[#BBA4F7] text-4xl font-bold text-center pt-20">Powerful Features</h3>
+            <p class="text-gray-300 text-center py-5 text-lg">
+                CryptoFlow gives you the edge with advanced tools designed for both beginners and <br> professional
+                traders.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 my-10 px-4 md:px-8">
+                <div
+                    class="border border-[#383A44] hover:bg-[#2F323C] p-6 rounded-2xl shadow-md mb-6 hover:shadow-xl transition-shadow">
+                    <div
+                        class="bg-[#393856] hover:bg-[#4F4C74] text-purple-600 w-14 h-14 flex items-center justify-center rounded-xl mb-4 text-2xl">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-activity h-6 w-6">
+                            <path
+                                d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2">
+                            </path>
+                        </svg>
+                    </div>
+                    <h3 class="text-white font-bold text-2xl mb-2">Real-time Analytics</h3>
+                    <p class="text-gray-400 text-lg">
+                        Monitor market movements with advanced charts and indicators updated in real-time.
+                    </p>
+                </div>
+
+                <div
+                    class="border border-[#383A44] hover:bg-[#2F323C] p-6 rounded-2xl shadow-md mb-6 hover:shadow-xl transition-shadow">
+                    <div
+                        class="bg-[#393856] hover:bg-[#4F4C74]  text-purple-600 w-14 h-14 flex items-center justify-center rounded-xl mb-4 text-2xl">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-lock h-6 w-6">
+                            <rect width="18" height="11" x="3" y="11" rx="2" ry="2"></rect>
+                            <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-white font-bold text-2xl mb-2">Bank-level security</h3>
+                    <p class="text-gray-400 text-lg">
+                        Your assets are protected with military-grade encryption and multi-factor authentication.
+                    </p>
+                </div>
+
+                <div
+                    class="border border-[#383A44] hover:bg-[#2F323C] p-6 rounded-2xl shadow-md mb-6 hover:shadow-xl transition-shadow">
+                    <div
+                        class="bg-[#393856] hover:bg-[#4F4C74]  text-purple-600 w-14 h-14 flex items-center justify-center rounded-xl mb-4 text-2xl">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-zap h-6 w-6">
+                            <path
+                                d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z">
+                            </path>
+                        </svg>
+                    </div>
+                    <h3 class="text-white font-bold text-2xl mb-2">Instant Execution</h3>
+                    <p class="text-gray-400 text-lg">
+                        Execute trades in milliseconds with our high-performance trading engine.
+                    </p>
+                </div>
+
+                <div
+                    class="border border-[#383A44] hover:bg-[#2F323C] p-6 rounded-2xl shadow-md mb-6 hover:shadow-xl transition-shadow">
+                    <div
+                        class="bg-[#393856] hover:bg-[#4F4C74]  text-purple-600 w-14 h-14 flex items-center justify-center rounded-xl mb-4 text-2xl">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-compass h-6 w-6">
+                            <path
+                                d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z">
+                            </path>
+                            <circle cx="12" cy="12" r="10"></circle>
+                        </svg>
+                    </div>
+                    <h3 class="text-white font-bold text-2xl mb-2">Smart Portfolio</h3>
+                    <p class="text-gray-400 text-lg">
+                        Optimize your crypto holdings with AI-powered portfolio suggestions.
+                    </p>
+                </div>
+
+                <div
+                    class="border border-[#383A44] hover:bg-[#2F323C] p-6 rounded-2xl shadow-md mb-6 hover:shadow-xl transition-shadow">
+                    <div
+                        class="bg-[#393856] hover:bg-[#4F4C74]  text-purple-600 w-14 h-14 flex items-center justify-center rounded-xl mb-4 text-2xl">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-chart-line h-6 w-6">
+                            <path d="M3 3v16a2 2 0 0 0 2 2h16"></path>
+                            <path d="m19 9-5 5-4-4-3 3"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-white font-bold text-2xl mb-2">Price Alerts</h3>
+                    <p class="text-gray-400 text-lg">
+                        Never miss an opportunity with customizable price alerts and notifications.
+                    </p>
+                </div>
+
+                <div
+                    class="border border-[#383A44] hover:bg-[#2F323C] p-6 rounded-2xl shadow-md mb-6 hover:shadow-xl transition-shadow">
+                    <div
+                        class="bg-[#4F4C74] text-purple-600 w-14 h-14 flex items-center justify-center rounded-xl mb-4 text-2xl">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-shield h-6 w-6">
+                            <path
+                                d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z">
+                            </path>
+                        </svg>
+                    </div>
+                    <h3 class="text-white font-bold text-2xl mb-2">Cold Storage</h3>
+                    <p class="text-gray-400 text-lg">
+                        Majority of assets stored in offline cold wallets for maximum security.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div>
+            <h3 class="text-[#BAA3F8] text-center text-4xl font-semibold pt-20">How it works</h3>
+            <p class="text-gray-400 text-center text-lg pt-5">Getting started with CryptoFlow is easy. Follow these
+                simple
+                steps to
+                begin your crypto <br> journey.</p>
+        </div>
+
+        <div class="w-full grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 my-10 px-4 md:px-8">
+
+            <div class="border border-[#383A44] p-6 rounded-2xl shadow-md mb-6 hover:shadow-xl transition-shadow">
+                <div
+                    class="inline-block -mt-12 -ml-12 mb-6 bg-[#252836] border border-[#383A44] text-[#A78BFA] px-3 py-1 rounded-lg font-bold text-lg shadow-lg">
+                    01
+                </div>
+                <div
+                    class="bg-[#393856] text-purple-600 w-14 h-14 flex items-center justify-center rounded-xl mb-4 text-2xl">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="lucide lucide-download h-6 w-6">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                        <polyline points="7 10 12 15 17 10"></polyline>
+                        <line x1="12" x2="12" y1="15" y2="3"></line>
+                    </svg>
+                </div>
+                <h3 class="text-white font-bold text-2xl mb-2">Create Your Account</h3>
+                <p class="text-gray-400 text-lg">
+                    Sign up in minutes with our streamlined onboarding process. No complicated forms or lengthy
+                    verification.
+                </p>
+            </div>
+
+            <div class="border border-[#383A44] p-6 rounded-2xl shadow-md mb-6 hover:shadow-xl transition-shadow">
+                <div
+                    class="inline-block -mt-12 -ml-12 mb-6 bg-[#252836] border border-[#383A44] text-[#A78BFA] px-3 py-1 rounded-lg font-bold text-lg shadow-lg">
+                    02
+                </div>
+                <div
+                    class="bg-[#393856] text-purple-600 w-14 h-14 flex items-center justify-center rounded-xl mb-4 text-2xl">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="lucide lucide-wallet h-6 w-6">
+                        <path
+                            d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1">
+                        </path>
+                        <path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"></path>
+                    </svg>
+                </div>
+                <h3 class="text-white font-bold text-2xl mb-2">Fund Your Wallet</h3>
+                <p class="text-gray-400 text-lg">
+                    Easily deposit crypto or fiat through multiple payment options with zero deposit fees.
+                </p>
+            </div>
+
+            <div class="border border-[#383A44] p-6 rounded-2xl shadow-md mb-6 hover:shadow-xl transition-shadow">
+                <div class="inline-block -mt-12 -ml-12 mb-6 bg-[#252836] border border-[#383A44] text-[#A78BFA] px-3 
+                py-1 rounded-lg font-bold text-lg shadow-lg">03</div>
+                <div
+                    class="bg-[#393856] text-purple-600 w-14 h-14 flex items-center justify-center rounded-xl mb-4 text-2xl">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="lucide lucide-chart-column-increasing h-6 w-6">
+                        <path d="M13 17V9"></path>
+                        <path d="M18 17V5"></path>
+                        <path d="M3 3v16a2 2 0 0 0 2 2h16"></path>
+                        <path d="M8 17v-3"></path>
+                    </svg>
+                </div>
+                <h3 class="text-white font-bold text-2xl mb-2">Start Trading</h3>
+                <p class="text-gray-400 text-lg">
+                    Access 50+ cryptocurrencies and start trading immediately with intuitive tools and real-time data.
+                </p>
+            </div>
+        </div>
+
+        <div class="flex justify-center">
+            <button class="px-6 py-3 text-white bg-[#A78BFA] hover:bg-[#6E59A5] rounded-xl ">Create free
+                account</button>
+        </div>
+
+        <div class="text-center mt-20">
+            <h3 class="text-4xl text-[#BEA6F8] font-semibold">What Our Users Say</h3>
+            <p class="pt-5 text-gray-400 text-lg">Join thousands of satisfied traders who have transformed their trading
+                experience with <br> CryptoFlow.
+            </p>
+
+            <div class="flex flex-col items-center justify-center w-full pt-20 gap-8">
+                <div class="w-full max-w-5xl border border-[#383A44] bg-[#2F323C] p-10 rounded-2xl shadow-xl">
+                    <div class="flex gap-1 mb-6">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-star h-5 w-5 text-yellow-500 fill-yellow-500">
+                            <path
+                                d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+                            </path>
+                        </svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-star h-5 w-5 text-yellow-500 fill-yellow-500">
+                            <path
+                                d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+                            </path>
+                        </svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-star h-5 w-5 text-yellow-500 fill-yellow-500">
+                            <path
+                                d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+                            </path>
+                        </svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-star h-5 w-5 text-yellow-500 fill-yellow-500">
+                            <path
+                                d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+                            </path>
+                        </svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-star h-5 w-5 text-yellow-500 fill-yellow-500">
+                            <path
+                                d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+                            </path>
+                        </svg>
+                    </div>
+
+
+                    <p class="text-white text-2xl text-left leading-snug mb-10">"CryptoFlow has completely transformed
+                        my
+                        crypto trading
+                        experience. The real-time
+                        analytics
+                        and AI recommendations have significantly improved my returns."</p>
+
+                    <div class="flex items-center gap-4">
+                        <div>
+                            <img class="w-14 h-14 rounded-full border border-purple-300"
+                                src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=100&h=100&fit=crop"
+                                alt="">
+                        </div>
+                        <div class="flex flex-col items-start">
+                            <p class="font-semibold text-white">Michael Chen</p>
+                            <p class="text-[#929AA5]">Full-time Trader</p>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center mt-20">
+            <h3 class="text-[#BDA6F8] text-4xl font-semibold">Simple, Transparent Pricing</h3>
+            <p class="text-gray-400 py-5 text-lg ">Choose the plan that best fits your trading needs. All plans include
+                our core
+                platform features.</p>
+
+        </div>
+
+        <div class="flex justify-center pt-5">
+            <div class="rounded-full bg-[#1E2028] p-1 inline-flex items-center border border-gray-800 ">
+                <button
+                    class="px-6 py-2 font-medium rounded-full transition-all duration-300 text-[#9CA3AF] hover:bg-[#9B87F5] hover:text-white">Monthly</button>
+                <button
+                    class=" px-6 py-2 font-medium rounded-full transition-all duration-300 text-[#9CA3AF] hover:bg-[#9B87F5] hover:text-white">Annual
+                    <span class="text-xs ml-1 opacity-90">save 20%</span></button>
+            </div>
+        </div>
+
+
+
+
+
+
+        <div class="pt-20 grid grid-cols-1 md:grid-cols-3 mx-auto px-4 gap-6 max-w-7xl">
+            <div class="w-full border border-gray-300 p-8 rounded-2xl flex flex-col">
+                <div>
+                    <h3 class="text-white text-2xl font-semibold mb-2">Basic</h3>
+                    <p class="text-white text-4xl font-semibold mb-4">$0</p>
+                    <p class="text-[#898F9A] leading-relaxed ">Perfect for beginners getting started with
+                        crypto
+                        trading.</p>
+                    <button class="w-full py-3 rounded-xl bg-[#2F323C] hover:bg-[#383A44] text-white my-7">Get
+                        Started</button>
+
+
+                    <div>
+                        <p class="text-gray-200">What's included:</p>
+                        <div class="flex gap-3 items-center pt-3">
+                            <svg class="w-5 h-5 text-[#9B87F5]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                                    d="M5 13l4 4L19 7">
+                                </path>
+                            </svg>
+                            <span class="text-[#9CA3AF]">Access to 20+ cryptocurrencies</span>
+
+                        </div>
+
+                        <div class="flex gap-3 items-center py-1">
+                            <svg class="w-5 h-5 text-[#9B87F5]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                                    d="M5 13l4 4L19 7">
+                                </path>
+                            </svg>
+                            <span class="text-[#9CA3AF]">Basic charting tools</span>
+
+                        </div>
+
+                        <div class="flex gap-3 items-center py-1">
+                            <svg class="w-5 h-5 text-[#9B87F5]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                                    d="M5 13l4 4L19 7">
+                                </path>
+                            </svg>
+                            <span class="text-[#9CA3AF]">Market data with 15-min delay</span>
+
+                        </div>
+
+                        <div class="flex gap-3 items-center py-1">
+                            <svg class="w-5 h-5 text-[#9B87F5]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                                    d="M5 13l4 4L19 7">
+                                </path>
+                            </svg>
+                            <span class="text-[#9CA3AF]">Email support</span>
+
+                        </div>
+
+                        <div class="flex gap-3 items-center py-1">
+                            <svg class="w-5 h-5 text-[#9B87F5]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                                    d="M5 13l4 4L19 7">
+                                </path>
+                            </svg>
+                            <span class="text-[#9CA3AF]">Mobile app access</span>
+
+                        </div>
+
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2nd -->
+            <div class="max-w-[420px]  border border-[#9B87F5] shadow-xl mx-auto rounded-2xl">
+                <h3 class="text-white bg-[#9B87F5] py-3 text-center rounded-xl corners-rounded">Most
+                    Popular
+                </h3>
+                <div class="p-8">
+                    <h3 class="text-white text-2xl font-semibold mb-2">Pro</h3>
+                    <p class="text-white text-4xl font-semibold mb-4">$19 <span
+                            class="text-[#898F9A] text-sm">/month</span></p>
+                    <p class="text-[#898F9A] leading-relaxed ">Designed for active traders seeking advanced tools.
+                    </p>
+                    <button class="w-full py-3 rounded-xl bg-[#C6ADF9] hover:bg-[#6E59A5] text-white my-7">Start
+                        7-Day
+                        Free Trial</button>
+
+                    <div>
+                        <p class="text-gray-200">What's included:</p>
+                        <div class="flex gap-3 items-center pt-3">
+                            <svg class="w-5 h-5 text-[#9B87F5]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                                    d="M5 13l4 4L19 7">
+                                </path>
+                            </svg>
+                            <span class="text-[#9CA3AF]">Access to 50+ cryptocurrencies</span>
+
+                        </div>
+
+                        <div class="flex gap-3 items-center py-1">
+                            <svg class="w-5 h-5 text-[#9B87F5]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                                    d="M5 13l4 4L19 7">
+                                </path>
+                            </svg>
+                            <span class="text-[#9CA3AF]">Advanced charting tools</span>
+
+                        </div>
+
+                        <div class="flex gap-3 items-center py-1">
+                            <svg class="w-5 h-5 text-[#9B87F5]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                                    d="M5 13l4 4L19 7">
+                                </path>
+                            </svg>
+                            <span class="text-[#9CA3AF]">Real-time market data</span>
+
+                        </div>
+
+                        <div class="flex gap-3 items-center py-1">
+                            <svg class="w-5 h-5 text-[#9B87F5]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                                    d="M5 13l4 4L19 7">
+                                </path>
+                            </svg>
+                            <span class="text-[#9CA3AF]">Priority email support</span>
+
+                        </div>
+
+                        <div class="flex gap-3 items-center py-1">
+                            <svg class="w-5 h-5 text-[#9B87F5]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                                    d="M5 13l4 4L19 7">
+                                </path>
+                            </svg>
+                            <span class="text-[#9CA3AF]">Reduced trading fees (0.1%)</span>
+
+                        </div>
+
+                        <div class="flex gap-3 items-center py-1">
+                            <svg class="w-5 h-5 text-[#9B87F5]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                                    d="M5 13l4 4L19 7">
+                                </path>
+                            </svg>
+                            <span class="text-[#9CA3AF]">API access</span>
+
+                        </div>
+
+                        <div class="flex gap-3 items-center py-1">
+                            <svg class="w-5 h-5 text-[#9B87F5]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                                    d="M5 13l4 4L19 7">
+                                </path>
+                            </svg>
+                            <span class="text-[#9CA3AF]">Portfolio analytics</span>
+
+                        </div>
+
+
+
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3rd -->
+
+            <div class="max-w-[420px] border border-gray-300 mx-auto p-8 rounded-2xl">
+                <div>
+                    <h3 class="text-white text-2xl font-semibold mb-2">Enterprise</h3>
+                    <p class="text-white text-4xl font-semibold mb-4">$49 <span
+                            class="text-[#898F9A] text-sm">/month</span></p>
+                    <p class="text-[#898F9A] leading-relaxed ">Comprehensive solution for professional traders.</p>
+                    <button class="w-full py-3 rounded-xl bg-[#2F323C] hover:bg-[#383A44] text-white my-7">Contact
+                        Sales</button>
+
+                    <div>
+                        <p class="text-gray-200">What's included:</p>
+                        <div class="flex gap-3 items-center pt-3">
+                            <svg class="w-5 h-5 text-[#9B87F5]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                                    d="M5 13l4 4L19 7">
+                                </path>
+                            </svg>
+                            <span class="text-[#9CA3AF]">Access to all cryptocurrencies</span>
+
+                        </div>
+
+                        <div class="flex gap-3 items-center py-1">
+                            <svg class="w-5 h-5 text-[#9B87F5]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                                    d="M5 13l4 4L19 7">
+                                </path>
+                            </svg>
+                            <span class="text-[#9CA3AF]">Professional-grade charts</span>
+
+                        </div>
+
+                        <div class="flex gap-3 items-center py-1">
+                            <svg class="w-5 h-5 text-[#9B87F5]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                                    d="M5 13l4 4L19 7">
+                                </path>
+                            </svg>
+                            <span class="text-[#9CA3AF]">Real-time market data</span>
+
+                        </div>
+
+                        <div class="flex gap-3 items-center py-1">
+                            <svg class="w-5 h-5 text-[#9B87F5]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                                    d="M5 13l4 4L19 7">
+                                </path>
+                            </svg>
+                            <span class="text-[#9CA3AF]">24/7 dedicated support</span>
+
+                        </div>
+
+                        <div class="flex gap-3 items-center py-1">
+                            <svg class="w-5 h-5 text-[#9B87F5]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                                    d="M5 13l4 4L19 7">
+                                </path>
+                            </svg>
+                            <span class="text-[#9CA3AF]">Zero trading fees</span>
+
+                        </div>
+
+                        <div class="flex gap-3 items-center py-1">
+                            <svg class="w-5 h-5 text-[#9B87F5]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                                    d="M5 13l4 4L19 7">
+                                </path>
+                            </svg>
+                            <span class="text-[#9CA3AF]">Advanced API access</span>
+
+                        </div>
+
+                        <div class="flex gap-3 items-center py-1">
+                            <svg class="w-5 h-5 text-[#9B87F5]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                                    d="M5 13l4 4L19 7">
+                                </path>
+                            </svg>
+                            <span class="text-[#9CA3AF]">Institutional-grade security</span>
+
+                        </div>
+
+                        <div class="flex gap-3 items-center py-1">
+                            <svg class="w-5 h-5 text-[#9B87F5]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                                    d="M5 13l4 4L19 7">
+                                </path>
+                            </svg>
+                            <span class="text-[#9CA3AF]">Custom reporting</span>
+
+                        </div>
+
+                        <div class="flex gap-3 items-center py-1">
+                            <svg class="w-5 h-5 text-[#9B87F5]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                                    d="M5 13l4 4L19 7">
+                                </path>
+                            </svg>
+                            <span class="text-[#9CA3AF]">Team management</span>
+
+                        </div>
+
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="max-w-7xl mx-auto px-5 md:px-10 text-center">
+            <h3 class="text-[#C2AAF8] font-semibold text-3xl md:text-4xl pt-20 text-center">Frequently Asked Questions
+            </h3>
+            <p class="text-[#9CA3AF] text-center text-lg pt-5">Got questions about CryptoFlow? We've got answers. If
+                you don't see what you're
+                looking
+                for, <br> reach out to our support team.</p>
+
+
+            <div class="pt-10 flex items-center justify-center ">
+                <div class="w-full max-w-4xl space-y-4">
+
+                    <div class="relative bg-[#161b22] border border-gray-700 rounded-xl overflow-hidden ">
+
+                        <input type="checkbox"
+                            class="peer absolute opacity-0 inset-0 w-full h-16 cursor-pointer z-10" />
+
+                        <label class="relative pr-10 flex items-center justify-between p-6 cursor-pointer">
+                            <span class="text-white text-lg tracking-tight ">How secure is
+                                CryptoFlow?</span>
+
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                                stroke="currentColor"
+                                class="absolute right-6 w-5 h-5 text-gray-400 transition-transform duration-300 peer-checked:rotate-180">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                            </svg>
+                        </label>
+
+                        <div class="max-h-0 overflow-hidden transition-all duration-300 peer-checked:max-h-[500px]">
+                            <div class="px-6 pb-6 text-gray-400 leading-relaxed">
+                                CryptoFlow employs end-to-end encryption, multi-factor authentication, and cold storage
+                                for
+                                the majority of assets to ensure the highest level of security for our users.
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="relative bg-[#161b22] border border-gray-700 rounded-xl overflow-hidden">
+
+                        <input type="checkbox"
+                            class="peer absolute opacity-0 inset-0 w-full h-16 cursor-pointer z-10" />
+                        <label class=" relative flex items-center justify-between p-6 cursor-pointer">
+                            <span class="text-white text-lg text">What cryptocurrencies can I trade on
+                                CryptoFlow?</span>
+
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                                stroke="currentColor"
+                                class="absolute right-6 w-5 h-5 text-gray-400 transition-transform duration-300 peer-checked:rotate-180">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                            </svg>
+                        </label>
+
+                        <div class="max-h-0 overflow-hidden transition-all duration-300 peer-checked:max-h-[500px]">
+                            <div class="px-6 pb-6 text-gray-400 leading-relaxed">
+                                CryptoFlow supports trading of over 50 cryptocurrencies, including Bitcoin (BTC),
+                                Ethereum (ETH), Solana (SOL), Cardano (ADA), Ripple (XRP), and many more. We regularly
+                                add new cryptocurrencies based on market trends and user demand.
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="relative bg-[#161b22] border border-gray-700 rounded-xl overflow-hidden">
+
+                        <input type="checkbox"
+                            class="peer absolute opacity-0 inset-0 w-full h-16 cursor-pointer z-10" />
+                        <label class="relative pr-10 flex items-center justify-between p-6 cursor-pointer">
+                            <span class="text-white text-lg tracking-tight">What are the fees for using
+                                CryptoFlow?</span>
+
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                                stroke="currentColor"
+                                class="absolute right-6 w-5 h-5 text-gray-400 transition-transform duration-300 peer-checked:rotate-180">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                            </svg>
+                        </label>
+
+                        <div class="max-h-0 overflow-hidden transition-all duration-300 peer-checked:max-h-[500px]">
+                            <div class="px-6 pb-6 text-gray-400 leading-relaxed">
+                                Our fee structure is transparent and competitive. Basic accounts pay 0.25% per trade,
+                                Pro accounts pay 0.1%, and Enterprise accounts pay no trading fees. There are no hidden
+                                fees, and we don't charge for deposits. Withdrawal fees vary by cryptocurrency to cover
+                                network costs.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="relative bg-[#161b22] border border-gray-700 rounded-xl overflow-hidden">
+
+                        <input type="checkbox"
+                            class="peer absolute opacity-0 inset-0 w-full h-16 cursor-pointer z-10" />
+                        <label class="relative pr-10 flex items-center justify-between p-6 cursor-pointer">
+                            <span class="text-white text-lg tracking-tight">How do I deposit funds into my CryptoFlow
+                                account?</span>
+
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                                stroke="currentColor"
+                                class="absolute right-6 w-5 h-5 text-gray-400 transition-transform duration-300 peer-checked:rotate-180">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                            </svg>
+                        </label>
+
+                        <div class="max-h-0 overflow-hidden transition-all duration-300 peer-checked:max-h-[500px]">
+                            <div class="px-6 pb-6 text-gray-400 leading-relaxed">
+                                CryptoFlow supports trading of over 50 cryptocurrencies, including Bitcoin (BTC),
+                                Ethereum (ETH), Solana (SOL), Cardano (ADA), Ripple (XRP), and many more. We regularly
+                                add new cryptocurrencies based on market trends and user demand.
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="relative bg-[#161b22] border border-gray-700 rounded-xl overflow-hidden">
+
+                        <input type="checkbox"
+                            class="peer absolute opacity-0 inset-0 w-full h-16 cursor-pointer z-10" />
+                        <label class="relative pr-10 flex items-center justify-between p-6 cursor-pointer">
+                            <span class="text-white text-lg tracking-tight">
+                                Is CryptoFlow available in my country?</span>
+
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                                stroke="currentColor"
+                                class="absolute right-6 w-5 h-5 text-gray-400 transition-transform duration-300 peer-checked:rotate-180">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                            </svg>
+                        </label>
+
+                        <div class="max-h-0 overflow-hidden transition-all duration-300 peer-checked:max-h-[500px]">
+                            <div class="px-6 pb-6 text-gray-400 leading-relaxed">
+                                CryptoFlow is available in over 140 countries worldwide. However, due to regulatory
+                                constraints, we cannot serve users from certain jurisdictions. Please check our Terms of
+                                Service or contact our support team to verify availability in your specific location.
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="relative bg-[#161b22] border border-gray-700 rounded-xl overflow-hidden">
+
+                        <input type="checkbox"
+                            class="peer absolute opacity-0 inset-0 w-full h-16 cursor-pointer z-10" />
+                        <label class="relative pr-10 flex items-center justify-between p-6 cursor-pointer">
+                            <span class="text-white text-lg tracking-tight">How do I get started with CryptoFlow?</span>
+
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                                stroke="currentColor"
+                                class="absolute right-6 w-5 h-5 text-gray-400 transition-transform duration-300 peer-checked:rotate-180">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                            </svg>
+                        </label>
+
+                        <div class="max-h-0 overflow-hidden transition-all duration-300 peer-checked:max-h-[500px]">
+                            <div class="px-6 pb-6 text-gray-400 leading-relaxed">
+
+                                Getting started is simple. Create an account, complete the verification process (which
+                                typically takes less than 10 minutes), deposit funds using your preferred method, and
+                                you're ready to start trading. Our intuitive interface is designed to make
+                                cryptocurrency trading accessible for beginners while offering powerful tools for
+                                experienced traders.
+
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+
+
+
+        <div class="flex items-center justify-center p-4 md:p-10">
+
+            <div class="w-full bg-[#1a1d29] border border-gray-800 rounded-3xl p-8 text-center shadow-2xl">
+                <h2 class="text-white text-4xl text-center font-semibold">Ready to revolutionize your <span
+                        class="text-purple-300 text-4xl font-bold">crypto trading?</span></h2>
+
+                <p class="text-white text-lg text-gray-400 pt-5">Join thousands of traders who have already
+                    upgraded
+                    their crypto experience
+                    with <br> CryptoFlow.
+                    Start today with zero risk.</p>
+
+                <div class="flex flex-col items-center gap-4">
+                    <button class="px-9 py-3 mt-5 text-white bg-[#C6ADF9] hover:bg-[#AE98F7] rounded-xl">Get
+                        Started
+                        for
+                        Free<i class="fa-solid fa-arrow-right ml-3"></i></button>
+                    <button class="px-9 py-3 text-white bg-black hover:bg-gray-700 rounded-xl">
+                        Schedule
+                        Demo</button>
+                </div>
+                <p class="text-gray-200 mt-5">No credit card required. Cancel anytime.</p>
+            </div>
+        </div>
+
+
+        <footer class="px-6 md:px-20 py-16">
+
+            <div class="max-w-7xl flex flex-wrap justify-between gap-10">
+
+                <div class="flex flex-col max-w-sm">
+                    <div class="flex items-center text-2xl font-bold">
+                        <span class="text-white">Crypto</span>
+                        <span class="text-[#9B87F5]">Flow</span>
+                    </div>
+                    <p class="text-gray-400 py-6 text-lg leading-relaxed">
+                        The most trusted cryptocurrency platform, <br>
+                        empowering traders with innovative <br>
+                        tools and unparalleled security.
+                    </p>
+
+                    <div class="flex items-center gap-5">
+                        <a href="#" class="text-gray-400 hover:text-[#C2AAF8] transition-all duration-300">
+                            <i class="fa-brands fa-facebook-f text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-[#C2AAF8] transition-all duration-300">
+                            <i class="fa-brands fa-twitter text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-[#C2AAF8] transition-all duration-300">
+                            <i class="fa-brands fa-instagram text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-[#C2AAF8] transition-all duration-300">
+                            <i class="fa-brands fa-linkedin-in text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-[#C2AAF8] transition-all duration-300">
+                            <i class="fa-brands fa-github text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="flex flex-wrap gap-12 md:gap-24">
+                    <div class="flex flex-col space-y-4">
+                        <h3 class="text-lg text-white font-semibold">Products</h3>
+                        <div class="flex flex-col space-y-2 text-gray-400">
+                            <a class="hover:text-[#9B78BE] transition-colors" href="#">Exchange</a>
+                            <a class="hover:text-[#9B78BE] transition-colors" href="#">Wallet</a>
+                            <a class="hover:text-[#9B78BE] transition-colors" href="#">API</a>
+                            <a class="hover:text-[#9B78BE] transition-colors" href="#">Institutional</a>
+                            <a class="hover:text-[#9B78BE] transition-colors" href="#">DeFi Platform</a>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col space-y-4">
+                        <h3 class="text-lg text-white font-semibold">Resources</h3>
+                        <div class="flex flex-col space-y-2 text-gray-400">
+                            <a class="hover:text-[#9B78BE] transition-colors" href="#">Blog</a>
+                            <a class="hover:text-[#9B78BE] transition-colors" href="#">Tutorials</a>
+                            <a class="hover:text-[#9B78BE] transition-colors" href="#">Market Data</a>
+                            <a class="hover:text-[#9B78BE] transition-colors" href="#">Documentation</a>
+                            <a class="hover:text-[#9B78BE] transition-colors" href="#">Help Center</a>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col space-y-4">
+                        <h3 class="text-lg text-white font-semibold">Company</h3>
+                        <div class="flex flex-col space-y-2 text-gray-400">
+                            <a class="hover:text-[#9B78BE] transition-colors" href="#">About</a>
+                            <a class="hover:text-[#9B78BE] transition-colors" href="#">Careers</a>
+                            <a class="hover:text-[#9B78BE] transition-colors" href="#">Press</a>
+                            <a class="hover:text-[#9B78BE] transition-colors" href="#">Legal & Privacy</a>
+                            <a class="hover:text-[#9B78BE] transition-colors" href="#">Contact Us</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div
+                class="w-full mt-12 pt-8 border-t border-gray-800 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-500 text-sm text-center">
+                    &copy; 2024 CryptoFlow. All rights reserved. <br>
+                    Distributed By <span class="text-purple-300 underline cursor-pointer">ThemeWagon</span>
+                </p>
+
+                <div class="flex gap-4">
+                    <a class="text-gray-400" href="#">Terms of Service</a>
+                    <a class="text-gray-400" href="#">Privacy Policy</a>
+                    <a class="text-gray-400 " href="#">Cookie policy</a>
+                </div>
+            </div>
+
+
+        </footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+
+</html>
